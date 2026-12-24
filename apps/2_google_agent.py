@@ -8,7 +8,7 @@ from langgraph.checkpoint.memory import MemorySaver
 
 model = ChatGroq(model="openai/gpt-oss-20b")
 search = GoogleSerperAPIWrapper()
-memory = MemorySaver(serper_api_key="f560faa8016e05e82f8076f577cca12a4badcd00")
+memory = MemorySaver()
 
 agent = create_agent(
     model=model,
